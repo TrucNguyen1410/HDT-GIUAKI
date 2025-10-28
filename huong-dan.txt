@@ -7,6 +7,12 @@ Bước 2: chạy dự án
 cd app
 flutter run 
 
+thêm admin mới: 
+cd api
+node insert_admin.js (thay đổi tên hay mật khẩu thì đổi ở insert_admin.js)
+ctrl + c
+npm run dev
+
 II. Các trường dữ liệu 
 1. Bảng activities: để lưu các hoạt động đã tạo
 2. Bảng registrations: để lưu các hoạt động sv đã đăng ký
